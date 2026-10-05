@@ -11,7 +11,7 @@ export const brand = {
 };
 
 export const nav = [
-  { label: "Work", href: "/projects" },
+  { label: "Projects", href: "/projects" },
   { label: "Expertise", href: "/expertise" },
   { label: "Insights", href: "/insights" },
   { label: "Impact", href: "/impact" },

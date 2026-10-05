@@ -25,6 +25,7 @@ export default function Header() {
   const [hidden, setHidden] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [projectsOpen, setProjectsOpen] = useState(false); // mobile submenu
   const [query, setQuery] = useState("");
   const [prevPath, setPrevPath] = useState(pathname);
   const lastY = useRef(0);
@@ -35,7 +36,14 @@ export default function Header() {
     setPrevPath(pathname);
     setMenuOpen(false);
     setSearchOpen(false);
+    setProjectsOpen(false);
   }
+
+  // Close the menu and drop focus so the desktop dropdown doesn't stay open after navigating.
+  const onNavigate = () => {
+    setMenuOpen(false);
+    (document.activeElement as HTMLElement | null)?.blur();
+  };
 
   // Transparent over each page's opening hero, solid after it; hides while scrolling down.
   useEffect(() => {
@@ -91,15 +99,52 @@ export default function Header() {
 
           <nav className={`main-nav${menuOpen ? " is-open" : ""}`} id="main-nav" aria-label="Primary">
             <ul>
-              {nav.map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className={isActive(item.href) ? "is-active" : undefined} onClick={() => setMenuOpen(false)}>
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
+              {nav.map((item) =>
+                item.href === "/projects" ? (
+                  <li key={item.href} className={`has-sub${projectsOpen ? " is-open" : ""}`}>
+                    <div className="sub-row">
+                      <Link href={item.href} className={isActive(item.href) ? "is-active" : undefined} onClick={onNavigate}>
+                        {item.label}
+                        <svg className="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true">
+                          <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
+                        </svg>
+                      </Link>
+                      <button
+                        className="sub-toggle"
+                        aria-label={projectsOpen ? "Hide projects" : "Show projects"}
+                        aria-expanded={projectsOpen}
+                        aria-controls="projects-submenu"
+                        onClick={() => setProjectsOpen((open) => !open)}
+                      >
+                        <span aria-hidden="true">+</span>
+                      </button>
+                    </div>
+                    <div className="submenu" id="projects-submenu">
+                      <ul className="submenu-panel">
+                        {projects.map((p) => (
+                          <li key={p.slug}>
+                            <Link href={`/projects/${p.slug}`} className={pathname === `/projects/${p.slug}` ? "is-current" : undefined} onClick={onNavigate}>
+                              <span className="sub-title">{p.title}</span>
+                              <span className="sub-meta">{p.category} · {p.location}</span>
+                            </Link>
+                          </li>
+                        ))}
+                        <li className="submenu-all">
+                          <Link href="/projects" onClick={onNavigate}>All projects →</Link>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                ) : (
+                  <li key={item.href}>
+                    <Link href={item.href} className={isActive(item.href) ? "is-active" : undefined} onClick={onNavigate}>
+                      {item.label}
+                    </Link>
+                  </li>
+                )
+              )}
               <li>
-                <Link href="/contact" className="nav-cta" onClick={() => setMenuOpen(false)}>Contact</Link>
+                <Link href="/contact" className="nav-cta" onClick={onNavigate}>Contact</Link>
               </li>
             </ul>
           </nav>
