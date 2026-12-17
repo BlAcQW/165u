@@ -5,9 +5,9 @@ export const brand = {
   descriptor: "Holdings",
   legalName: "165Us Holdings",
   tagline: "165Us Holdings designs venues, districts and experiences that bring people together.",
-  email: "hello@165usholdings.example",
-  careersEmail: "careers@165usholdings.example",
-  phone: "+44 20 0000 0000",
+  email: "office@165UsHoldings.com",
+  careersEmail: "office@165UsHoldings.com",
+  phone: "+1 (417) 288-5305",
 };
 
 export const nav = [
@@ -105,10 +105,10 @@ export const about = {
 };
 
 export const offices = [
-  { city: "London", address: "10 Example Street, London EC1A 1AA", phone: "+44 20 0000 0000", image: "/images/offices/london.jpg" },
-  { city: "New York", address: "200 Sample Avenue, New York, NY 10001", phone: "+1 212 000 0000", image: "/images/offices/new-york.jpg" },
-  { city: "Singapore", address: "1 Placeholder Road, Singapore 018989", phone: "+65 6000 0000", image: "/images/offices/singapore.jpg" },
-  { city: "Sydney", address: "50 Demo Street, Sydney NSW 2000", phone: "+61 2 0000 0000", image: "/images/offices/sydney.jpg" },
+  { city: "London", address: "London EC1A 1AA", image: "/images/offices/london.jpg" },
+  { city: "New York", address: "New York, New York 10001", image: "/images/offices/new-york.jpg" },
+  { city: "Singapore", address: "Singapore 178882", image: "/images/offices/singapore.jpg" },
+  { city: "Sydney", address: "Sydney NSW 2000", image: "/images/offices/sydney.jpg" },
 ];
 
 export const impact = {

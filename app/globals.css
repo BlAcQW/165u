@@ -352,8 +352,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .office-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .office h3 { font-size: 24px; margin: 18px 0 8px; }
-.office p { color: var(--c-muted); margin-bottom: 6px; }
-.office a:hover { color: var(--c-accent); }
+.office p { color: var(--c-muted); }
 
 .media-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
 .media-split.is-reversed > :first-child { order: 2; }

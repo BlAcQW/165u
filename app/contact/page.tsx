@@ -46,7 +46,6 @@ export default function ContactPage() {
               <article key={o.city} className="office reveal">
                 <h3>{o.city}</h3>
                 <p>{o.address}</p>
-                <a href={`tel:${o.phone.replace(/\s/g, "")}`}>{o.phone}</a>
               </article>
             ))}
           </div>

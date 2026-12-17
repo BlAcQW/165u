@@ -102,7 +102,6 @@ export default function AboutPage() {
                 <Media src={o.image} alt={o.city} className="ratio-4x3" sizes="(max-width: 640px) 100vw, 25vw" />
                 <h3>{o.city}</h3>
                 <p>{o.address}</p>
-                <a href={`tel:${o.phone.replace(/\s/g, "")}`}>{o.phone}</a>
               </article>
             ))}
           </div>
