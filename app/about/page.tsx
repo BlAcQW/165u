@@ -17,8 +17,8 @@ export default function AboutPage() {
       <section className="section">
         <div className="container split">
           <p className="section-label reveal">Our story</p>
-          <div className="prose prose-lg reveal">
-            {about.story.map((para, i) => <p key={i}>{para}</p>)}
+          <div className="prose prose-lg">
+            {about.story.map((para, i) => <p key={i} className="reveal">{para}</p>)}
           </div>
         </div>
       </section>
