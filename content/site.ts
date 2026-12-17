@@ -89,14 +89,16 @@ export const about = {
     { title: "Open by default", text: "Venues should give back to their neighbourhoods every day of the year." },
   ],
   studioImages: ["/images/about/studio-1.jpg", "/images/about/studio-2.jpg"],
-  leadership: [
-    { name: "Alex Morgan", role: "Managing Director" },
-    { name: "Sam Okafor", role: "Design Principal" },
-    { name: "Priya Raman", role: "Principal, Urban Planning" },
-    { name: "Daniel Weiss", role: "Principal, Event Overlay" },
-    { name: "Mei Tanaka", role: "Director of Sustainability" },
-    { name: "Jordan Lee", role: "Director of Digital Experience" },
-  ],
+  // Each string in `bio` is one paragraph. Replace with Steven's own words; add as many paragraphs as needed.
+  leader: {
+    name: "Steven L Clark",
+    role: "CEO, Executive Leadership",
+    image: "/images/clark.jpeg",
+    bio: [
+      "Steven L Clark is CEO of 165Us Holdings, leading the company's work on stadiums, arenas, civic spaces and cultural districts.",
+      "The focus is simple: design the places where people love to be together, and design them to stay loved for generations.",
+    ],
+  },
 };
 
 export const offices = [
@@ -206,7 +208,7 @@ export const footer = {
     { title: "Work", links: [{ label: "Projects", href: "/projects" }, { label: "Expertise", href: "/expertise" }, { label: "Insights", href: "/insights" }] },
     { title: "Studio", links: [{ label: "About", href: "/about" }, { label: "Leadership", href: "/about#leadership" }, { label: "Studios", href: "/about#studios" }, { label: "Careers", href: "/careers" }] },
     { title: "Impact", links: [{ label: "Sustainability", href: "/impact#sustainability" }, { label: "Community", href: "/impact#community" }, { label: "Reports", href: "/impact#reports" }] },
-    { title: "Follow", links: [{ label: "Instagram", href: "https://www.instagram.com/" }, { label: "LinkedIn", href: "https://www.linkedin.com/" }, { label: "YouTube", href: "https://www.youtube.com/" }] },
+    { title: "Follow", links: [{ label: "WhatsApp", href: "https://wa.me/14172885305" }, { label: "Telegram", href: "https://t.me/+14172885305" }] },
   ],
   legal: [
     { label: "Privacy", href: "/legal/privacy" },

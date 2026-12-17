@@ -9,8 +9,6 @@ export const metadata: Metadata = {
   description: about.hero.text,
 };
 
-const initials = (name: string) => name.split(" ").map((n) => n[0]).join("");
-
 export default function AboutPage() {
   return (
     <>
@@ -80,15 +78,16 @@ export default function AboutPage() {
           <div className="section-head">
             <h2 className="section-title reveal">Leadership</h2>
           </div>
-          <ul className="people-grid">
-            {about.leadership.map((p) => (
-              <li key={p.name} className="person reveal">
-                <span className="avatar" aria-hidden="true">{initials(p.name)}</span>
-                <p className="person-name">{p.name}</p>
-                <p className="person-role">{p.role}</p>
-              </li>
-            ))}
-          </ul>
+          <div className="split">
+            <div className="reveal">
+              <Media src={about.leader.image} alt={about.leader.name} className="ratio-3x4 leader-photo" sizes="320px" />
+              <h3 className="person-name">{about.leader.name}</h3>
+              <p className="person-role">{about.leader.role}</p>
+            </div>
+            <div className="prose prose-lg reveal">
+              {about.leader.bio.map((para, i) => <p key={i}>{para}</p>)}
+            </div>
+          </div>
         </div>
       </section>
 
