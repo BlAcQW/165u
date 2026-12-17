@@ -89,14 +89,17 @@ export const about = {
     { title: "Open by default", text: "Venues should give back to their neighbourhoods every day of the year." },
   ],
   studioImages: ["/images/about/studio-1.jpg", "/images/about/studio-2.jpg"],
-  // Each string in `bio` is one paragraph. Replace with Steven's own words; add as many paragraphs as needed.
+  // Each string in `bio` is one paragraph.
   leader: {
     name: "Steven L Clark",
     role: "CEO, Executive Leadership",
     image: "/images/clark.jpeg",
     bio: [
-      "Steven L Clark is CEO of 165Us Holdings, leading the company's work on stadiums, arenas, civic spaces and cultural districts.",
-      "The focus is simple: design the places where people love to be together, and design them to stay loved for generations.",
+      "Steven L. Clark is the Chief Executive Officer of 165Us Holdings, where he leads the company's strategic vision, business development, and commitment to shaping exceptional environments that bring people, communities, and cultures together.",
+      "Under his leadership, 165Us Holdings focuses on the planning, design, development, and transformation of stadiums, arenas, civic spaces, and cultural districts. His approach is grounded in the belief that the most successful places are those that go beyond their physical structures to create meaningful experiences, foster human connection, strengthen community identity, and leave a lasting impact.",
+      "At the heart of his vision is a simple but enduring principle: to design and develop places where people genuinely love to gather, connect, celebrate, and create lasting memories. These are spaces designed not only to serve the needs of today but also to remain relevant, meaningful, and cherished by future generations.",
+      "Through a long-term perspective that brings together thoughtful design, strategic leadership, innovation, and a deep understanding of how people interact with their surroundings, Steven is committed to advancing places that stand the test of time.",
+      "His vision for 165Us Holdings extends beyond creating buildings and destinations. It is about shaping enduring community assets, elevating the public experience, and establishing places that become an integral part of the social, cultural, and civic fabric of the communities they serve.",
     ],
   },
 };

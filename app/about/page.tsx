@@ -84,8 +84,8 @@ export default function AboutPage() {
               <h3 className="person-name">{about.leader.name}</h3>
               <p className="person-role">{about.leader.role}</p>
             </div>
-            <div className="prose prose-lg reveal">
-              {about.leader.bio.map((para, i) => <p key={i}>{para}</p>)}
+            <div className="prose prose-lg">
+              {about.leader.bio.map((para, i) => <p key={i} className="reveal">{para}</p>)}
             </div>
           </div>
         </div>
