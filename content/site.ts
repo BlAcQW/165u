@@ -5,8 +5,8 @@ export const brand = {
   descriptor: "Holdings",
   legalName: "165Us Holdings",
   tagline: "165Us Holdings designs venues, districts and experiences that bring people together.",
-  email: "office@165UsHoldings.com",
-  careersEmail: "office@165UsHoldings.com",
+  email: "Info@165usholdings.com",
+  careersEmail: "Career@165usholdings.com",
   phone: "+1 (417) 288-5305",
 };
 
